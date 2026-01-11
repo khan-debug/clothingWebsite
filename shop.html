@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - LUXE ATELIER</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">LUXE ATELIER</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="cart-link">
+                    <a href="#cart">Cart</a>
+                    <span class="cart-count" id="cartCount">0</span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Shop Header -->
+    <section class="shop-header">
+        <div class="container">
+            <h1>Our Collection</h1>
+            <p>Timeless pieces, carefully curated</p>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="new">New Drops</button>
+                <button class="filter-btn" data-filter="essentials">Essentials</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="new">
+                    <div class="product-image">
+                        <img src="images/product-1.jpg" alt="Classic White Shirt">
+                        <div class="product-overlay">
+                            <button class="btn-add-cart" onclick="addToCart('Classic White Shirt', 129)">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic White Shirt</h3>
+                        <p class="product-price">$129</p>
+                        <div class="color-options">
+                            <span class="color-dot" style="background: white; border: 1px solid #ddd;" data-image="images/product-1.jpg"></span>
+                            <span class="color-dot" style="background: black;" data-image="images/product-1-black.jpg"></span>
+                            <span class="color-dot" style="background: #8B7355;" data-image="images/product-1-beige.jpg"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="essentials">
+                    <div class="product-image">
+                        <img src="images/product-2.jpg" alt="Tailored Blazer">
+                        <div class="product-overlay">
+                            <button class="btn-add-cart" onclick="addToCart('Tailored Blazer', 349)">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Tailored Blazer</h3>
+                        <p class="product-price">$349</p>
+                        <div class="color-options">
+                            <span class="color-dot" style="background: #2C2C2C;" data-image="images/product-2.jpg"></span>
+                            <span class="color-dot" style="background: #1A365D;" data-image="images/product-2-navy.jpg"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="premium">
+                    <div class="product-image">
+                        <img src="images/product-3.jpg" alt="Cashmere Sweater">
+                        <div class="product-overlay">
+                            <button class="btn-add-cart" onclick="addToCart('Cashmere Sweater', 279)">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cashmere Sweater</h3>
+                        <p class="product-price">$279</p>
+                        <div class="color-options">
+                            <span class="color-dot" style="background: #F5F5DC;" data-image="images/product-3.jpg"></span>
+                            <span class="color-dot" style="background: #808080;" data-image="images/product-3-gray.jpg"></span>
+                            <span class="color-dot" style="background: #8B0000;" data-image="images/product-3-burgundy.jpg"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="new">
+                    <div class="product-image">
+                        <img src="images/product-4.jpg" alt="Slim Fit Trousers">
+                        <div class="product-overlay">
+                            <button class="btn-add-cart" onclick="addToCart('Slim Fit Trousers', 159)">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Slim Fit Trousers</h3>
+                        <p class="product-price">$159</p>
+                        <div class="color-options">
+                            <span class="color-dot" style="background: #000;" data-image="images/product-4.jpg"></span>
+                            <span class="color-dot" style="background: #36454F;" data-image="images/product-4-charcoal.jpg"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="essentials">
+                    <div class="product-image">
+                        <img src="images/product-5.jpg" alt="Cotton T-Shirt">
+                        <div class="product-overlay">
+                            <button class="btn-add-cart" onclick="addToCart('Cotton T-Shirt', 89)">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cotton T-Shirt</h3>
+                        <p class="product-price">$89</p>
+                        <div class="color-options">
+                            <span class="color-dot" style="background: white; border: 1px solid #ddd;" data-image="images/product-5.jpg"></span>
+                            <span class="color-dot" style="background: black;" data-image="images/product-5-black.jpg"></span>
+                            <span class="color-dot" style="background: #808080;" data-image="images/product-5-gray.jpg"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="premium">
+                    <div class="product-image">
+                        <img src="images/product-6.jpg" alt="Leather Jacket">
+                        <div class="product-overlay">
+                            <button class="btn-add-cart" onclick="addToCart('Leather Jacket', 599)">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Leather Jacket</h3>
+                        <p class="product-price">$599</p>
+                        <div class="color-options">
+                            <span class="color-dot" style="background: #000;" data-image="images/product-6.jpg"></span>
+                            <span class="color-dot" style="background: #654321;" data-image="images/product-6-brown.jpg"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="new">
+                    <div class="product-image">
+                        <img src="images/product-7.jpg" alt="Wool Coat">
+                        <div class="product-overlay">
+                            <button class="btn-add-cart" onclick="addToCart('Wool Coat', 449)">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Wool Coat</h3>
+                        <p class="product-price">$449</p>
+                        <div class="color-options">
+                            <span class="color-dot" style="background: #8B7355;" data-image="images/product-7.jpg"></span>
+                            <span class="color-dot" style="background: #000;" data-image="images/product-7-black.jpg"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-category="essentials">
+                    <div class="product-image">
+                        <img src="images/product-8.jpg" alt="Denim Jeans">
+                        <div class="product-overlay">
+                            <button class="btn-add-cart" onclick="addToCart('Denim Jeans', 139)">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Denim Jeans</h3>
+                        <p class="product-price">$139</p>
+                        <div class="color-options">
+                            <span class="color-dot" style="background: #1560BD;" data-image="images/product-8.jpg"></span>
+                            <span class="color-dot" style="background: #000;" data-image="images/product-8-black.jpg"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>LUXE ATELIER</h4>
+                    <p>Timeless fashion for the modern era</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#instagram">Instagram</a></li>
+                        <li><a href="#pinterest">Pinterest</a></li>
+                        <li><a href="#twitter">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUXE ATELIER. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
